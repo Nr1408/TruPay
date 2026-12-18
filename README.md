@@ -1,8 +1,40 @@
 # TruPay
 
+**A modern, mobile-first UPI payments experience with security at its core.**
+
+TruPay is a web and Android-friendly payment app prototype that brings payments, QR scanning, transaction history, rewards, and fraud protection into one polished interface. Built with React and Firebase, it is designed to make every transaction feel fast, clear, and trustworthy.
+
+## What you can do
+
+- **Scan & pay** — Use a QR code to make quick UPI payments.
+- **Send money** — Choose a recipient, enter an amount, and complete a protected transaction flow.
+- **Track activity** — Review recent and historical transactions at a glance.
+- **Stay protected** — Explore AI-inspired risk insights, transaction shields, and security alerts.
+- **Unlock rewards** — Discover offers, cashback, and reward options from a dedicated store.
+- **Personalize your experience** — Use theme, language, profile, PIN, and biometric settings.
+- **Sign in securely** — Authenticate with Google or phone number OTP through Firebase.
+
+## Built for
+
+- Visitors who want to explore a clean UPI-style payment interface
+- Developers testing mobile payments and authentication flows
+- Hackathons and prototypes that need a polished React foundation
+- Android projects using Capacitor
+
+## Tech highlights
+
+- React 18 + TypeScript
+- Vite and Tailwind CSS
+- shadcn/ui and Radix UI
+- Firebase Authentication
+- Capacitor for Android support
+- QR code scanning and generation
+- Internationalization with i18next
+- Responsive, mobile-first interface
+
 ## Authentication Setup (Google + Phone OTP)
 
-This project now uses Firebase Authentication in [src/lib/firebase.ts](src/lib/firebase.ts) and [src/pages/Login.tsx](src/pages/Login.tsx).
+This project uses Firebase Authentication in [src/lib/firebase.ts](src/lib/firebase.ts) and [src/pages/Login.tsx](src/pages/Login.tsx).
 
 ### 1. Create local env file
 
